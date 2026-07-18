@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- House silhouette in gold -->
+  <!-- Roof -->
+  <polygon points="16,2 30,14 2,14" fill="#C9A24B" opacity="0.9"/>
+  <!-- Chimney -->
+  <rect x="20" y="5" width="3" height="6" fill="#C9A24B" opacity="0.9"/>
+  <!-- Body -->
+  <rect x="5" y="13" width="22" height="16" fill="#C9A24B" opacity="0.9"/>
+  <!-- Door -->
+  <rect x="13" y="20" width="6" height="9" fill="#3B0A1A" opacity="0.9"/>
+  <!-- Left window -->
+  <rect x="7" y="17" width="4" height="4" fill="#3B0A1A" opacity="0.9"/>
+  <!-- Right window -->
+  <rect x="21" y="17" width="4" height="4" fill="#3B0A1A" opacity="0.9"/>
+</svg>
